@@ -55,7 +55,8 @@ PLAYLISTS = {
     "uncutvip": "https://allplaylist.vercel.app/UNCUT.json",
     "voovivip": "https://allplaylist.vercel.app/VOOVI.json",
     "newott": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/ottpl_sm.m3u",
-    "newottlive":"https://raw.githubusercontent.com/0ashalive/allplaylist/refs/heads/main/ott_catalog.json",
+    "newottlive": "https://raw.githubusercontent.com/0ashalive/allplaylist/refs/heads/main/ott_catalog.json",
+    "wweott": "https://raw.githubusercontent.com/0ashalive/allplaylist/refs/heads/main/data/wweott.json",
     
 }
 
