@@ -57,7 +57,8 @@ PLAYLISTS = {
     "newott": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/ottpl_sm.m3u",
     "newottlive": "https://raw.githubusercontent.com/0ashalive/allplaylist/refs/heads/main/ott_catalog.json",
     "wweott": "https://raw.githubusercontent.com/0ashalive/allplaylist/refs/heads/main/data/wweott.json",
-    "jiobdlive": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/balajibroadband.m3u",
+    "liveus": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/balajibroadband.m3u",
+    "jiobdlive": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/mac_playlist.m3u",
     
 }
 
