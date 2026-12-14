@@ -59,6 +59,7 @@ PLAYLISTS = {
     "wweott": "https://raw.githubusercontent.com/0ashalive/allplaylist/refs/heads/main/data/wweott.json",
     "liveus": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/balajibroadband.m3u",
     "jiobdlive": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/mac_playlist.m3u",
+    "tamillocal": "https://raw.githubusercontent.com/pocket-tamil/m3u_source/refs/heads/main/local_channels.m3u",
     
 }
 
