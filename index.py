@@ -60,6 +60,13 @@ PLAYLISTS = {
     "liveus": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/balajibroadband.m3u",
     "jiobdlive": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/mac_playlist.m3u",
     "tamillocal": "https://raw.githubusercontent.com/pocket-tamil/m3u_source/refs/heads/main/local_channels.m3u",
+    "sportsz": "https://raw.githubusercontent.com/Muji777/Exp/refs/heads/main/SportsZ",
+    "antiktv": "https://drive.usercontent.google.com/u/0/uc?id=1yVSC3yYT5PYNxCX81FV4v8cw9xRdQZfL&export=download",
+    "mnstv": "https://drive.usercontent.google.com/u/0/uc?id=1xqTQ3LlYRnZDuR49LL9FX7fR6L_mWYV-&export=download",
+    "neotv": "https://drive.usercontent.google.com/u/0/uc?id=15YPNAi2Zk40d4uvUxwzKPbd7zYj76uA8&export=download",
+    "nelentv":"https://raw.githubusercontent.com/amazeyourself/m3u/refs/heads/main/nelen.m3u",
+    "ustvnow":"https://drive.usercontent.google.com/u/0/uc?id=1vTNtR-8ck6V4oiuEKtQUaIvs79RmdAYb&export=download",
+    
     
 }
 
