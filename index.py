@@ -67,7 +67,8 @@ PLAYLISTS = {
     "nelentv":"https://raw.githubusercontent.com/amazeyourself/m3u/refs/heads/main/nelen.m3u",
     "ustvnow":"https://drive.usercontent.google.com/u/0/uc?id=1vTNtR-8ck6V4oiuEKtQUaIvs79RmdAYb&export=download",
     "zeelivetv": "https://drive.usercontent.google.com/u/0/uc?id=126wbqAhZ0xlwtT_fz1iAxBcc-3qnVqxC&export=download",
-    
+    "fancodebd": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_bd.m3u",
+    "fancodein": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_in.m3u",
     
 }
 
