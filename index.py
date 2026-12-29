@@ -66,6 +66,7 @@ PLAYLISTS = {
     "neotv": "https://drive.usercontent.google.com/u/0/uc?id=15YPNAi2Zk40d4uvUxwzKPbd7zYj76uA8&export=download",
     "nelentv":"https://raw.githubusercontent.com/amazeyourself/m3u/refs/heads/main/nelen.m3u",
     "ustvnow":"https://drive.usercontent.google.com/u/0/uc?id=1vTNtR-8ck6V4oiuEKtQUaIvs79RmdAYb&export=download",
+    "zeelivetv": "https://drive.usercontent.google.com/u/0/uc?id=126wbqAhZ0xlwtT_fz1iAxBcc-3qnVqxC&export=download",
     
     
 }
